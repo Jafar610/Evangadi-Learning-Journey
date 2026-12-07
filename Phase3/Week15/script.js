@@ -108,6 +108,42 @@ import path from "path"
 // })
 
 
+// / const http = require("http");
+// const fs = require("fs");
+// const mimeType = require("mime-types");
+
+// const server = http.createServer((req, res)=>{
+//  let reqPath = req.url;
+//  if(reqPath ==='/'){
+//    reqPath = '/index.html';
+//  }
+
+//  let urlPath = "AppleWebsite" + reqPath;
+//  console.log(urlPath);
+
+//   const type = mimeType.lookup(reqPath);
+
+//   fs.readFile(`${urlPath}`, (err, data)=>{
+//      if(err){
+//       res.write('<h1>Page Not Found</h1>');
+//       res.end();
+//      }
+//      else{
+//         res.writeHead(200, {'content-type': type});
+//         res.write(data);
+//         res.end();
+//      }
+//   })
+// });
+
+// server.listen(4412, (err)=>{
+//   if(err){
+//     console.log(err);
+//   }
+//   console.log("Your server is running.");
+// })
+
+
 import express from "express"
 
 
