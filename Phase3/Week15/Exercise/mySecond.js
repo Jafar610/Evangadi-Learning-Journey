@@ -7,3 +7,4 @@ function myMultiplier(a){
 }
 
 console.log(myMultiplier(2));
+
