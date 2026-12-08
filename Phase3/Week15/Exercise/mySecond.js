@@ -1,10 +1,12 @@
-const result = require("./myFirst")
-
-console.log(result.result);
-
-function myMultiplier(a){
-    return a * 3
+function myMultiplier(num) {
+  return num * 3;
 }
 
-console.log(myMultiplier(2));
+const secondResult = myMultiplier(4);
+console.log(secondResult);
+
+module.exports = { myMultiplier };
+
+
+
 

@@ -1,6 +1,10 @@
 console.log("My first module");
 
-function myMultiplier(a){
-    return a * 2;
+function myMultiplier(num) {
+  return num * 2;
 }
-export const result = myMultiplier(4)
+
+const firstResult = myMultiplier(4);
+console.log(firstResult);
+
+module.exports = { myMultiplier };
