@@ -1,13 +1,31 @@
 const http = require("http");
-const {random} = require("./randomNumber.js");
+const { random } = require("./randomNumber.js");
+const fs = require("fs");
+const mimeType = require("mime-types");
 
-const server = http.createServer((req, res)=>{
-    const result = random(10)
-    res.end(`${result}`);
+const server = http.createServer((req, res) => {
+  // const result = random(10)
+  // res.end(`${result}`);
+  let reqPath = req.url;
+  if (reqPath === "/") {
+    reqPath = "/index.html";
+  }
+
+  let filePath = "./static/apple-html-css-replica" + reqPath;
+
+  fs.readFile(`${filePath}`, (err, data) => {
+    if (err) {
+      res.write("<h1>Page Not Found</h1>");
+      res.end();
+    } else {
+      res.writeHead(200, { "content-type": mimeType.lookup(reqPath) });
+      res.write(data);
+      res.end();
+    }
+  });
 });
 
-
-server.listen(1234, (err)=>{
-    if(err) throw err;
-    console.log("Server running")
-})
+server.listen(1234, (err) => {
+  if (err) throw err;
+  console.log("Server running");
+});
