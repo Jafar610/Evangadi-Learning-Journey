@@ -40,6 +40,10 @@ server.get('/about', (req, res)=>{
   res.end("<h1>Welcome to about page.</h1>")
 });
 
+server.get('/contact', (req, res)=>{
+  res.end("<h1>Welcome to contact page.</h1>")
+})
+
 
 
 server.listen(1234, (err) => {
