@@ -27,15 +27,20 @@ const express = require("express");
 // });
 
 const server = express();
-server.use(express.static("./static/apple-html-css-replica"))
+// server.use(express.static("./static/apple-html-css-replica"))
 
 server.get('/', (req, res)=>{
   // const result = random(10)
   // res.end(`${result}`);
   // res.write("<h1>Hello world.</h1>")
 
+});
 
-})
+server.get('/about', (req, res)=>{
+  res.end("<h1>Welcome to about page.</h1>")
+});
+
+
 
 server.listen(1234, (err) => {
   if (err) throw err;
