@@ -19,31 +19,17 @@ const express = require("express");
 //       res.write("<h1>Page Not Found</h1>");
 //       res.end();
 //     } else {
-//       res.writeHead(200, { "content-type": mimeType.lookup(reqPath) });
+//       res.writeHead(200, {"content-type": mimeType.lookup(reqPath) });
 //       res.write(data);
 //       res.end();
 //     }
 //   });
 // });
 
+
+
 const server = express();
-// server.use(express.static("./static/apple-html-css-replica"))
-
-server.get('/', (req, res)=>{
-  // const result = random(10)
-  // res.end(`${result}`);
-  // res.write("<h1>Hello world.</h1>")
-
-});
-
-server.get('/about', (req, res)=>{
-  res.end("<h1>Welcome to about page.</h1>")
-});
-
-server.get('/contact', (req, res)=>{
-  res.end("<h1>Welcome to contact page.</h1>")
-})
-
+server.use(express.static("./static/apple-html-css-replica"))
 
 
 server.listen(1234, (err) => {
