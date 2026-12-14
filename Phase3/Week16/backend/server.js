@@ -63,6 +63,11 @@ app.get("/create-table", (req, res) => {
 
 });
 
+
+app.post('/addInfo', (req, res)=>{
+    console.log(req.body);
+})
+
 app.listen(1234, () => {
   console.log("Server is running.");
 });
