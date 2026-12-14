@@ -2,6 +2,7 @@ const express = require("express");
 const mysql = require("mysql2");
 
 const app = express();
+app.use(express.json());
 
 let Connection = mysql.createConnection({
   host: "localhost",
@@ -65,7 +66,29 @@ app.get("/create-table", (req, res) => {
 
 
 app.post('/addInfo', (req, res)=>{
-    console.log(req.body);
+    const {name, address, company} = req.body;
+
+    Connection.query(`INSERT INTO customer(name) VALUES (?)`,[name],(err, data)=>{
+        if(err){
+            console.log("Error Found", err.message);
+        }else{
+            console.table(data);
+        }
+
+        const id = data.insertId;
+        Connection.query(`INSERT INTO address(customer_id, address) VALUES (?, ?)`,[id, address],(err, data)=>{
+            if(err) throw err.message;
+            console.table(data);
+        });
+
+
+        Connection.query(`INSERT INTO company(customer_id, company_name) VALUES (?, ?)`, [id, company],(err, data)=>{
+            if(err) throw err.message;
+            console.log(data);
+        })
+    })
+
+    res.end("Data Inserted Successfully.");
 })
 
 app.listen(1234, () => {
