@@ -93,12 +93,32 @@ app.post('/addInfo', (req, res)=>{
 
 
 app.get('/data', (req, res)=>{
-    Connection.query(`SELECT customer.customer_id, customer.name, address.address, company.company_name FROM customer JOIN address JOIN company ON customer.customer_id = company.customer_id `,(err, data, fields)=>{
+    Connection.query(`SELECT customer.customer_id, customer.name, address.address, company.company_name FROM customer JOIN address JOIN company ON customer.customer_id = company.customer_id AND customer.customer_id = address.customer_id `,(err, data, fields)=>{
         if(err) throw err.message;
         console.table(data);
         console.log(fields)
     });
 })
+
+app.delete('/delete/:id',(req, res)=>{
+    const {id} = req.params;
+    Connection.query(`DELETE FROM address WHERE customer_id = ?`,[id],(err, data)=>{
+        if(err) throw err.message;
+        console.table(data);
+    });
+    Connection.query(`DELETE FROM company WHERE customer_id = ?`,[id],(err, data)=>{
+        if(err) throw err.message;
+        console.table(data);
+    });
+    Connection.query(`DELETE FROM customer WHERE customer_id = ?`,[id],(err, data)=>{
+        if(err) throw err.message;
+        console.table(data);
+    });
+
+    res.end("Data Deleted.");
+});
+
+
 
 app.listen(1234, () => {
   console.log("Server is running.");
