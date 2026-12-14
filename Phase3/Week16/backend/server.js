@@ -49,6 +49,18 @@ app.get("/create-table", (req, res) => {
         }
     });
 
+    Connection.query(`CREATE TABLE IF NOT EXISTS company(
+        company_id INT AUTO_INCREMENT,
+        customer_id INT(11) NOT NULL,
+        company_name VARCHAR(255) NOT NULL,
+        PRIMARY KEY(company_id),
+        FOREIGN KEY(customer_id) REFERENCES customer(customer_id)
+        )`, (err, data)=>{
+            if(err){
+                console.log("Error Found", err.message);
+            }
+        })
+
 });
 
 app.listen(1234, () => {
