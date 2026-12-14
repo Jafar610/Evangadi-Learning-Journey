@@ -1,0 +1,56 @@
+const express = require("express");
+const mysql = require("mysql2");
+
+const app = express();
+
+let Connection = mysql.createConnection({
+  host: "localhost",
+  user: "Jafar",
+  password: "Password@12",
+  database: "mydb",
+  port: "3307",
+});
+
+Connection.connect((err) => {
+  if (err) throw err;
+  else {
+    console.log("DB Connected.");
+  }
+});
+
+app.get("/create-table", (req, res) => {
+  let table1 = `CREATE TABLE IF NOT EXISTS customer (
+    customer_id INT AUTO_INCREMENT,
+    name VARCHAR(255) NOT NULL,
+    PRIMARY KEY(customer_id)
+)`;
+
+
+
+  Connection.query(table1, (err, data, fields) => {
+    if (err) console.log("Error Found", err.message);
+    else {
+      res.end("<h1>Table Created</h1>");
+      console.table(data);
+    }
+  });
+
+
+
+  Connection.query(`CREATE TABLE IF NOT EXISTS address(
+        address_id INT AUTO_INCREMENT,
+        customer_id INT(11) NOT NULL,
+        address VARCHAR(255) NOT NULL,
+        PRIMARY KEY(address_id),
+        FOREIGN KEY(customer_id) REFERENCES customer(customer_id)
+    )`, (err, data)=>{
+        if(err){
+            console.log("Error Found", err.message);
+        }
+    });
+
+});
+
+app.listen(1234, () => {
+  console.log("Server is running.");
+});
