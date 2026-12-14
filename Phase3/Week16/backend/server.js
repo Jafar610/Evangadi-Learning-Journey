@@ -89,6 +89,15 @@ app.post('/addInfo', (req, res)=>{
     })
 
     res.end("Data Inserted Successfully.");
+});
+
+
+app.get('/data', (req, res)=>{
+    Connection.query(`SELECT customer.customer_id, customer.name, address.address, company.company_name FROM customer JOIN address JOIN company ON customer.customer_id = company.customer_id `,(err, data, fields)=>{
+        if(err) throw err.message;
+        console.table(data);
+        console.log(fields)
+    });
 })
 
 app.listen(1234, () => {
