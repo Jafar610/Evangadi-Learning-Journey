@@ -98,11 +98,11 @@ app.post("/addiphones", (req, res) => {
     starting_price,
     price_range,
     user_name,
-    password,
+    password
   } = req.body;
 
   DBconnection.query(
-    `INSERT INTO product (product_name, Product_url) VALUES(?, ?, ?)`,
+    `INSERT INTO product(product_name, Product_url) VALUES(?, ?)`,
     [product_name, product_url],
     (err, results) => {
       if (err) throw err.message;
@@ -117,7 +117,7 @@ app.post("/addiphones", (req, res) => {
           product_brief_desc,
           product_desc,
           product_img,
-          product_link,
+          product_link
         ],
         (err, results) => {
           if (err) throw err.message;
@@ -128,7 +128,7 @@ app.post("/addiphones", (req, res) => {
 
       //* Price 
 
-            DBconnection.query(`INSERT INTO price(product_id, starting_price, price_range) VALUES (?, ?)`, [product_id, starting_price, price_range], (err, results)=>{
+            DBconnection.query(`INSERT INTO price(product_id, starting_price, price_range) VALUES (?, ?, ?)`, [product_id, starting_price, price_range], (err, results)=>{
                 if(err) throw err.message;
                 console.table(results);
             });
@@ -149,6 +149,7 @@ app.post("/addiphones", (req, res) => {
             });
     },
   );
+  
 });
 
 // todo: Q1 Connecting to DB.
