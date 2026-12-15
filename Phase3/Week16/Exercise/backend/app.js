@@ -128,7 +128,25 @@ app.post("/addiphones", (req, res) => {
 
       //* Price 
 
+            DBconnection.query(`INSERT INTO price(product_id, starting_price, price_range) VALUES (?, ?)`, [product_id, starting_price, price_range], (err, results)=>{
+                if(err) throw err.message;
+                console.table(results);
+            });
 
+        //* user
+            DBconnection.query(`INSERT INTO user(user_name, user_password) VALUES(?, ?)`,[user_name, password], (err, results)=>{
+                if(err) throw err.message;
+                console.table(results)
+
+                // console.log(results.insertId);
+                const userId = results.insertId;
+
+                //* Orders
+                DBconnection.query(`INSERT INTO orders(product_id, user_id) VALUES(?, ?)`, [product_id, userId], (err, results)=>{
+                    if(err) throw err.message;
+                    console.table(results);
+                });
+            });
     },
   );
 });
