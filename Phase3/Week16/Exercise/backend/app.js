@@ -5,6 +5,10 @@ require("dotenv").config();
 const app = express();
 app.use(express.json());
 
+app.use(express.urlencoded({
+  extended:true,
+}));
+
 // todo: Q1 Creating connection setup.
 
 let DBconnection = mysql.createConnection({
@@ -101,6 +105,7 @@ app.post("/addiphones", (req, res) => {
     password
   } = req.body;
 
+
   DBconnection.query(
     `INSERT INTO product(product_name, Product_url) VALUES(?, ?)`,
     [product_name, product_url],
@@ -149,6 +154,8 @@ app.post("/addiphones", (req, res) => {
             });
     },
   );
+
+  res.send("Data Inserted successfully");
   
 });
 
