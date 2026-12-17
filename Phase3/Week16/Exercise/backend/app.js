@@ -9,6 +9,7 @@ app.use(express.urlencoded({
   extended:true,
 }));
 
+
 // todo: Q1 Creating connection setup.
 
 let DBconnection = mysql.createConnection({
@@ -29,7 +30,7 @@ app.get("/install", (req, res) => {
     PRIMARY KEY(product_id)
     )`;
 
-  let description = `CREATE TABLE IF NOT EXISTS description (
+let description = `CREATE TABLE IF NOT EXISTS description (
      description_id INT AUTO_INCREMENT,
      product_id INT(11) NOT NULL,
      product_brief_description VARCHAR(255) NOT NULL,
@@ -105,6 +106,7 @@ app.post("/addiphones", (req, res) => {
     password
   } = req.body;
 
+// cors
 
   DBconnection.query(
     `INSERT INTO product(product_name, Product_url) VALUES(?, ?)`,
@@ -158,6 +160,14 @@ app.post("/addiphones", (req, res) => {
   res.send("Data Inserted successfully");
   
 });
+
+
+app.get('/data',(req, res)=>{
+  DBconnection.query(`SELECT product.product_id AS id, product_name, description.product_brief_description, price.price_range AS monthly_price from product Join description Join price ON product.product_id = description.product_id AND product.product_id = price.product_id`,(err, results)=>{
+    if(err) throw err.message;
+    console.table(results);
+  })
+})
 
 // todo: Q1 Connecting to DB.
 DBconnection.connect((err) => {
