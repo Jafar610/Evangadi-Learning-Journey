@@ -1,5 +1,6 @@
 import Card1 from "./Components/Cards/Card1"
 import Card2 from "./Components/Cards/Card2"
+import Card3 from "./Components/Cards/Card3"
 import Footer from "./Components/Footer/Footer"
 import Header from "./Components/Header/Header"
 import Iphone11 from "./Components/Iphone11/Iphone11"
@@ -17,6 +18,7 @@ function App() {
       <Iphone11/>
       <Card1/>
       <Card2/>
+      <Card3/>
       <Footer/>
       
     </div>
