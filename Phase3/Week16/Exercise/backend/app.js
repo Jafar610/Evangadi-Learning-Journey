@@ -92,7 +92,7 @@ let description = `CREATE TABLE IF NOT EXISTS description (
 
 // todo: Q3 Inserting data.
 app.post("/addiphones", (req, res) => {
-  console.log(req.body);
+  // console.log(req.body);
   const {
     product_name,
     product_url,
@@ -106,7 +106,6 @@ app.post("/addiphones", (req, res) => {
     password
   } = req.body;
 
-// cors
 
   DBconnection.query(
     `INSERT INTO product(product_name, Product_url) VALUES(?, ?)`,
@@ -163,7 +162,7 @@ app.post("/addiphones", (req, res) => {
 
 
 app.get('/data',(req, res)=>{
-  DBconnection.query(`SELECT product.product_id AS id, product_name, description.product_brief_description, price.price_range AS monthly_price from product Join description Join price ON product.product_id = description.product_id AND product.product_id = price.product_id`,(err, results)=>{
+  DBconnection.query(`SELECT product.product_id AS id, product_name AS Name, description.product_brief_description AS description, price.price_range AS monthly_price from product Join description Join price ON product.product_id = description.product_id AND product.product_id = price.product_id`,(err, results)=>{
     if(err) throw err.message;
     console.table(results);
   })
