@@ -5,11 +5,11 @@ import cart from '../../assets/images/icons/cart.png'
 function Header() {
   return (
     <>
-        <header class="header-wrapper">
-        <div class="internal-wrapper">
-          <div class="header-links-wrapper">
+        <header className="header-wrapper">
+        <div className="internal-wrapper">
+          <div className="header-links-wrapper">
             <ul>
-              <li class="logo-link">
+              <li className="logo-link">
                 <a href="/"><img src={logo} /></a>
               </li>
               <li><a href="./about.html">About</a></li>
@@ -19,12 +19,12 @@ function Header() {
               <li><a href="#">tv</a></li>
               <li><a href="#">Music</a></li>
               <li><a href="#">Support</a></li>
-              <li class="search-link">
+              <li className="search-link">
                 <a href="/search/"
                   ><img src={searchIcon}
                 /></a>
               </li>
-              <li class="cart-link">
+              <li className="cart-link">
                 <a href="/cart/"><img src={cart} /></a>
               </li>
             </ul>
