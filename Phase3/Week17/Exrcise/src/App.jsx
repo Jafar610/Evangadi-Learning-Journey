@@ -1,5 +1,6 @@
 import Footer from "./Components/Footer/Footer"
 import Header from "./Components/Header/Header"
+import Iphone11Pro from "./Components/iphone11Pro/Iphone11Pro"
 import MacBookPro from "./Components/macbookPro/MacBookPro"
 import './css/styles.css'
 function App() {
@@ -9,7 +10,7 @@ function App() {
     <div className="outer-wrapper">
       <Header/>
       <MacBookPro/>
-
+      <Iphone11Pro/>
 
       <Footer/>
       
