@@ -20,7 +20,6 @@ function App() {
       <Card2/>
       <Card3/>
       <Footer/>
-      
     </div>
   )
 }

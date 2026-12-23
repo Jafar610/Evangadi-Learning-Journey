@@ -2,7 +2,6 @@ import React from 'react'
 import macLaptop from '../../assets/images/home/mac-laptop.jpg'
 function MacBookPro() {
   return (
-    <>
          <section className="main-highlight-wrapper">
         <div className="internal-wrapper">
           <div className="model">16-inch model</div>
@@ -23,7 +22,6 @@ function MacBookPro() {
           </div>
         </div>
       </section>
-    </>
   )
 }
 

@@ -1,4 +1,3 @@
-import React from "react";
 import Watchlogo from "../../assets/images/icons/watch-series5-logo.png"
 import cardLogo from "../../assets/images/icons/apple-card-logo.png"
 function Card1() {

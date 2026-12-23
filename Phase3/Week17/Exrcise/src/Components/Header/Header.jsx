@@ -4,7 +4,7 @@ import searchIcon from '../../assets/images/icons/search-icon.png'
 import cart from '../../assets/images/icons/cart.png'
 function Header() {
   return (
-    <>
+
         <header className="header-wrapper">
         <div className="internal-wrapper">
           <div className="header-links-wrapper">
@@ -31,7 +31,6 @@ function Header() {
           </div>
         </div>
       </header>    
-    </>
   )
 }
 

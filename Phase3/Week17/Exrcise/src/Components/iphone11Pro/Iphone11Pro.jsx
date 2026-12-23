@@ -2,7 +2,7 @@ import React from 'react'
 
 function Iphone11Pro() {
   return (
-    <>
+   
      <section className="second-hightlight-wrapper">
         <div className="internal-wrapper">
           <div className="title-wraper">iPhone 11 Pro</div>
@@ -23,7 +23,6 @@ function Iphone11Pro() {
           </div>
         </div>
       </section>
-    </>
   )
 }
 
