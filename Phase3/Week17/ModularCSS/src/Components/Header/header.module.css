@@ -1,0 +1,51 @@
+/* Header Style */
+.headerWrapper {
+  background-color: black;
+  color: #fff;
+  font-weight: 200;
+  font-size: 0.75em;
+  position: fixed; /* Biruk Kebede's contribution */
+  width: 100%;
+}
+.headerWrapper ul {
+  display: flex;
+  -webkit-box-pack: justify;
+  justify-content: space-between;
+}
+
+.internalWrapper {
+  width: 980px;
+  padding: 0 10px;
+  margin: 0 auto;
+}
+.headerWrapper .headerLinksWrapper ul li a {
+  text-decoration: none;
+  color: #fff;
+}
+.headerWrapper ul {
+  list-style: none;
+}
+.headerWrapper .headerLinksWrapper ul li {
+  display: inline-block;
+  padding: 14px 0 8px;
+  height: 25px;
+  opacity: 0.8;
+}
+.headerWrapper .headerLinksWrapper ul li:hover {
+  opacity: 1;
+}
+.logoLink,
+.searchLink,
+.cartLink {
+  width: 18px;
+  display: block;
+}
+.headerWrapper .headerLinksWrapper ul li.logoLink {
+  padding: 12px 0 10px;
+}
+.headerWrapper .headerLinksWrapper ul li.searchLink {
+  padding: 14px 0 8px;
+}
+.headerWrapper .headerLinksWrapper ul li.cartLink {
+  padding: 12px 0 10px;
+}

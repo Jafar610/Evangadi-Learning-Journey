@@ -1,4 +1,9 @@
 .bg{
-    background-color: violet;
+    background-color: blue;
+    color: white;
+}
+
+.btn{
+    background-color: brown;
     color: white;
 }

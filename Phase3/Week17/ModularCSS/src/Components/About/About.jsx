@@ -1,8 +1,8 @@
-import styles from './About.module.css'
+import styles from './about.module.css'
 function About() {
   return (
     <div>
-        <h1 className={styles.bg} >Welcome to About Page.</h1>
+        <h1 className={styles.bg}>Welcome to about page.</h1>
     </div>
   )
 }
