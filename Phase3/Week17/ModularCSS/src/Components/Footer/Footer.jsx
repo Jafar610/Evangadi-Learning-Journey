@@ -1,10 +1,10 @@
-import React from 'react'
 
+import styles from "./Footer.module.css"
 function Footer() {
   return (
-     <footer className="footer-wrapper">
-            <div className="internal-wrapper">
-              <div className="upper-text-container">
+     <footer className={styles.footerWrapper}>
+            <div className={styles.internalWrapper}>
+              <div className={styles.upperTextContainer}>
                 1. Trade In: Trade‑in values vary. iPhone 11 and iPhone 11 Pro
                 promotional pricing is after trade‑in of iPhone 8 Plus and iPhone X
                 in good condition. Additional trade‑in values require purchase of a
@@ -19,8 +19,8 @@ function Footer() {
                 Citizens One, and iPhone activation with AT&T, Sprint, T‑Mobile, or
                 Verizon. <a href="#"> Full terms apply</a>.
               </div>
-              <div className="footer-links-wrapper">
-                <div className="links-wrapper-1">
+              <div className={styles.footerLinksWrapper}>
+                <div className={styles.linksWrapper1}>
                   <h3>Shop and Learn</h3>
                   <ul>
                     <li><a href="#">Mac</a></li>
@@ -36,7 +36,7 @@ function Footer() {
                     <li><a href="#">Gift Cards</a></li>
                   </ul>
                 </div>
-                <div className="links-wrapper-2">
+                <div className={styles.linksWrapper2}>
                   <h3>Services</h3>
                   <ul>
                     <li><a href="#">Apple Music</a></li>
@@ -53,7 +53,7 @@ function Footer() {
                     <li><a href="#">iCloud.com</a></li>
                   </ul>
                 </div>
-                <div className="links-wrapper-3">
+                <div className={styles.linksWrapper3}>
                   <h3>Apple Store</h3>
                   <ul>
                     <li><a href="#">Find a Store</a></li>
@@ -69,7 +69,7 @@ function Footer() {
                     <li><a href="#">Shopping Help</a></li>
                   </ul>
                 </div>
-                <div className="links-wrapper-4">
+                <div className={styles.linksWrapper4}>
                   <h3>For Business</h3>
                   <ul>
                     <li><a href="#">Apple and Business</a></li>
@@ -93,7 +93,7 @@ function Footer() {
                   </ul>
                 </div>
     
-                <div className="links-wrapper-5">
+                <div className="linksWrapper5">
                   <h3>Apple Values</h3>
                   <ul>
                     <li><a href="#">Find a Store</a></li>
@@ -114,15 +114,15 @@ function Footer() {
                   </ul>
                 </div>
               </div>
-              <div className="my-apple-wrapper">
+              <div className={styles.myAppleWrapper}>
                 More ways to shop: <a href="#">Find an Apple Store</a> or
                 <a href="#">other retailer</a> near you. Or call 1-800-MY-APPLE.
               </div>
-              <div className="copyright-wrapper">
-                <div className="copyright">
+              <div className={styles.copyrightWrapper}>
+                <div className={styles.copyright}>
                   Copyright &copy; 2019 Apple Inc. All rights reserved.
                 </div>
-                <div className="footer-links-terms">
+                <div className={styles.footerLinksTerms}>
                   <ul>
                     <li><a href="#">Privacy Policy</a></li>
                     <li><a href="#">Terms of Use</a></li>
@@ -131,9 +131,9 @@ function Footer() {
                     <li><a href="#">Site Map</a></li>
                   </ul>
                 </div>
-                <div className="footer-country">
-                  <div className="flag-wrapper"><img src={flag} /></div>
-                  <div className="footer-country-name">United States</div>
+                <div className={styles.footerCountry}>
+                  <div className="flagWrapper"><img src="" /></div>
+                  <div className={styles.footerCountryName}>United States</div>
                 </div>
               </div>
             </div>
