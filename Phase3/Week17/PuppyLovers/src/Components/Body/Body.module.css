@@ -1,0 +1,48 @@
+/* Puppy Images container wrapper */
+.containerWrapper{
+    width: 70%;
+    margin: 40px auto;
+}
+
+.containerOne div{
+  width: 32%;
+}
+
+
+
+/* Three puppy images container */
+.containerOne{
+  display: flex;
+  justify-content: space-between;
+}
+
+/* Missing puppy box */
+.missingPuppy{
+  background-color: #ee4d65;
+}
+
+/* missing puppy text */
+.missingPuppy p{
+  text-align: center;
+  padding: 60px;
+  font-size: 50px;
+}
+
+
+/* more puppies text */
+.morePuppies h2{
+  font-size: 50px;
+  text-align: center;
+  color: #383a3c;
+  padding: 20px 0;
+}
+
+/* Two puppies container. */
+.containerTwo{
+  display: flex;
+  justify-content: space-between;
+}
+
+.containerTwo div{
+  width: 48%;
+}

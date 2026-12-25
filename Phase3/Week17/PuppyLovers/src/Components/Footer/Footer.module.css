@@ -1,0 +1,16 @@
+/* footer */
+.footer{
+  padding: 40px 0;
+}
+
+/* footer text */
+.footer h2{
+  font-size: 40px;
+  padding-bottom: 20px;
+}
+
+.bg-Blue {
+  background-color: #195774;
+  color: #ffffff;
+  text-align: center;
+}

@@ -1,0 +1,14 @@
+/* header */
+.header {
+  padding: 15px 0;
+}
+
+.header h1 {
+  font-size: 45px;
+}
+
+.bgBlue {
+  background-color: #195774;
+  color: #ffffff;
+  text-align: center;
+}
