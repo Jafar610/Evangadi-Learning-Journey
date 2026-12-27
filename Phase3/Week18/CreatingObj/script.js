@@ -20,5 +20,8 @@ const student = function (name, age){
 }
 
 let studOne = new student("Jafar", 24);
-console.log(studOne.greating())
+student.prototype.getName = function(){
+    return studOne.name;
+}
+console.log(studOne)
 
