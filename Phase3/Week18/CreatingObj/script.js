@@ -53,3 +53,4 @@ class Student extends Person {
 
 const student1 = new Student("Abebe", 21, "Computer Science");
 console.log(student1)
+student1.study();
