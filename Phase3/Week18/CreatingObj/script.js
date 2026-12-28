@@ -38,4 +38,18 @@ class Person{
 }
 
 const abe = new Person("Abebe", 22)
-console.log(abe.greeting())
+console.log(abe.greeting());
+
+class Student extends Person {
+  constructor(name, age, course) {
+    super(name, age);
+    this.course = course;
+  }
+
+  study() {
+    console.log(`${this.name} is studying ${this.course}.`);
+  }
+}
+
+const student1 = new Student("Abebe", 21, "Computer Science");
+console.log(student1)
