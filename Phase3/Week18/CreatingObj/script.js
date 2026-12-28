@@ -34,11 +34,13 @@ class Person{
         this.age = age
     }
 
-    greeting(){return "Hello there."}
+    introduce() {
+    console.log(`Hi, I'm ${this.name} and I'm ${this.age} years old.`);
+  }
+
 }
 
 const abe = new Person("Abebe", 22)
-console.log(abe.greeting());
 
 class Student extends Person {
   constructor(name, age, course) {
@@ -53,4 +55,5 @@ class Student extends Person {
 
 const student1 = new Student("Abebe", 21, "Computer Science");
 console.log(student1)
+student1.introduce();
 student1.study();
