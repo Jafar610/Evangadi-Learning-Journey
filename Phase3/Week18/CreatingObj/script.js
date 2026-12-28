@@ -25,3 +25,17 @@ student.prototype.getName = function(){
 }
 console.log(studOne)
 
+
+// todo: ES6 creating an object.
+
+class Person{
+    constructor(name, age){
+        this.name = name,
+        this.age = age
+    }
+
+    greeting(){return "Hello there."}
+}
+
+const abe = new Person("Abebe", 22)
+console.log(abe.greeting())
