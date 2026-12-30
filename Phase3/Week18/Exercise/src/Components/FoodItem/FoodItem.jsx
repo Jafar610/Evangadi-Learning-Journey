@@ -2,17 +2,17 @@ import { Component } from "react";
 
 export default class FoodItem extends Component {
   render() {
+    const {img, title, price, description} = this.props
     return (
-      
         <div className="single-food">
           <div className="img">
-            <img src={this.props.img} />
+            <img src={img} />
           </div>
           <div className="title-price">
-            <h3>{this.props.title}</h3>
-            <p>{this.props.price}</p>
+            <h3>{title}</h3>
+            <p>${price}</p>
           </div>
-          <div className="food-desc">{this.props.description}</div>
+          <div className="food-desc">{description}</div>
        
       </div>
     );
