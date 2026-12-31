@@ -57,3 +57,20 @@ const student1 = new Student("Abebe", 21, "Computer Science");
 console.log(student1)
 student1.introduce();
 student1.study();
+
+
+
+// todo: constructor function in normal JS.
+
+function AllPerson(name, age){
+    this.name = name,
+    this.age = age
+
+    this.greating = function(){
+        console.log("Hello there")
+    }
+}
+
+const Jafar = new AllPerson("Jafar", 24)
+const Getch = new AllPerson("Getch", 40)
+const End = new AllPerson("Endinia", 20)
