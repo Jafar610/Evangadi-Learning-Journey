@@ -8,19 +8,7 @@ export default class App extends Component {
     return (
       <div className="all-container">
         <Header />
-        <div className="foods-container">
-          {menuData.map((singleItem) => {
-            return (
-              <FoodItem
-                key={singleItem.id}
-                img={singleItem.img}
-                title={singleItem.title}
-                price={singleItem.price}
-                description={singleItem.desc}
-              />
-            );
-          })}
-        </div>
+       
       </div>
     );
   }
