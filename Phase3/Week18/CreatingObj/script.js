@@ -90,3 +90,13 @@ const Jafar = new Student23("Jafar", 24, "WRU")
 // const End = new AllPerson("Endinia", 20)
 
 console.log(Jafar);
+
+
+// todo: creating object using the class keyword.
+
+class PersonX {
+    constructor(name, age){
+        this.name = name,
+        this.age = age
+    }
+}
