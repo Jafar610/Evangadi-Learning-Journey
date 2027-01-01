@@ -71,6 +71,22 @@ function AllPerson(name, age){
     }
 }
 
-const Jafar = new AllPerson("Jafar", 24)
-const Getch = new AllPerson("Getch", 40)
-const End = new AllPerson("Endinia", 20)
+
+function Student23(name, age, school) {
+  AllPerson.call(this, name, age);
+  this.school = school;
+  this.study = function() {
+    console.log(`I am from ${this.school}.`);
+  };
+}
+
+Student23.prototype = Object.create(AllPerson.prototype);
+
+Student23.prototype.constructor = Student23;
+
+
+const Jafar = new Student23("Jafar", 24, "WRU")
+// const Getch = new AllPerson("Getch", 40)
+// const End = new AllPerson("Endinia", 20)
+
+console.log(Jafar);
