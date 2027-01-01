@@ -1,5 +1,7 @@
 import { Component } from 'react'
 import FoodItem from '../FoodItem/FoodItem';
+import menuData from "../../assets/Resource/data";
+
 
 export default class FoodList extends Component {
   render() {
